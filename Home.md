@@ -1,1 +1,1 @@
-Welcome to the LeTTo wiki!
+Willkommen zum LeTTo-Wiki!
